@@ -4,7 +4,7 @@
 
 Read F1 game telemetry over UDP in Node.js. The package includes a client, packet parsers, TypeScript types, and game constants. It is free to use and needs no RaceHub account or subscription.
 
-**Release status:** This README describes the `0.3.0` update in [PR #107](https://github.com/racehub-io/f1-telemetry-client/pull/107). The npm `latest` version is still `0.2.12`. Use the [source setup](#run-from-source) to try the new features before publication.
+**Release status:** The npm `latest` version is `0.3.0`.
 
 ## Supported formats
 
